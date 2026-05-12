@@ -44,7 +44,7 @@ A full-stack task management application built with Angular 19, Node.js, Express
 1. Clone the repository:
 
     ```sh
-    git clone https://github.com/manthanank/task-management-app.git
+    git clone https://github.com/aryasingh12221/-task-management-app
     cd task-management-app/backend
     ```
 
